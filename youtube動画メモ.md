@@ -6,3 +6,6 @@
 
 * 埋め込み動画パラメータまとめ
   * http://wisdommingle.com/youtube-embedded-player-parameter-customize/
+
+* 動画をjsで制御する
+  * https://blog.mach3.jp/2015/07/27/youtube-iframe-api.html
