@@ -3,3 +3,6 @@
 
 * 2つの動画をループ再生させる
   * http://wisdommingle.com/youtube-embedded-player-parameter-customize/
+
+* 埋め込み動画パラメータまとめ
+  * http://wisdommingle.com/youtube-embedded-player-parameter-customize/
