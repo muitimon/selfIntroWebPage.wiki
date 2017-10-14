@@ -6,3 +6,7 @@
 
 * 配置について absolute relative
   * https://naifix.com/relative-absolute/
+
+* 画像等に色の効果を与える
+  * http://migo-media.com/css-filter/
+  * これはすごいと思いました
