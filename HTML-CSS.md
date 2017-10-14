@@ -3,3 +3,6 @@
 
 * 動画を背景にする
    * http://coliss.com/articles/build-websites/operation/work/basic-fullscreen-video-background-by-mattgrosswork.html
+
+* 配置について absolute relative
+  * https://naifix.com/relative-absolute/
