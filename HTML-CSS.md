@@ -11,3 +11,6 @@
   * http://migo-media.com/css-filter/
   * これはすごいと思いました
   * http://chuckwebtips.hatenablog.com/entry/2015/06/25/000000
+
+* htmlファイルを開いたら指定秒で他のリンクに飛ぶ
+   * http://www.tohoho-web.com/wwwbeg5.htm
