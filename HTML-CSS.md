@@ -14,3 +14,6 @@
 
 * htmlファイルを開いたら指定秒で他のリンクに飛ぶ
    * http://www.tohoho-web.com/wwwbeg5.htm
+
+* youtube動画メモ
+   * http://detarame.moo.jp/2012/04/30/css%E3%81%A0%E3%81%91%E3%81%A7%E8%83%8C%E6%99%AF%E3%82%92%E3%83%95%E3%83%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3youtube%E3%81%AB%E3%81%99%E3%82%8B/
